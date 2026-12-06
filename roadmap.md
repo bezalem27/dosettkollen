@@ -7,4 +7,4 @@
 - [x] Testa hela Imovane 5 mg-flödet i webbläsaren mot ett lokalt test-API.
 - [ ] Testa hela Imovane 5 mg-flödet mot riktigt API (blockerad: riktig tunneladress saknas).
 - [ ] Sätt DOSETT_API_URL (blockerad: `DIN-TUNNEL` är en platshållare).
-- [ ] Spara projektets källfiler i GitHub-repot bezalem27/dosettkollen.
+- [x] Spara projektets källfiler i GitHub-repot bezalem27/dosettkollen.
